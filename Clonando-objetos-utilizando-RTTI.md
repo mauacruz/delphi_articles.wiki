@@ -118,17 +118,21 @@ end;
 ## Execução
 Desenvolvi um pequeno projeto para ficar mais fácil de visualizar o objeto clonado (código fonte no repositório).
 
-Tela inicial.
+**Tela inicial.**
+
 Ao executar o programa, nenhum objeto foi criado ainda. Devemos criar o item de estoque **origem** (botão _"criar"_);
 
 ![Tela inicial do programa.](https://github.com/mauacruz/delphi_articles/blob/d795e0764c94700ac1f936fe4521fd916a4160d0/ObjectClone/images/tela%20inicial.png)
 
-Item original criado.
-Após criar o item original, o programa irá exibi-lo na campo a esquerda (método _"ToString"_ :) ). Próximo passo será clonar o item de estoque origem. Será criado o item de estoque **destino** (botão _"clonar"_). Note que o ID dos objetos são diferentes, porém o conteúdo dos campos iguais.
+**Item original criado.**
+
+Após criar o item original, o programa irá exibi-lo na campo a esquerda (método _"ToString"_ :) ). 
 
 ![Item de estoque origem criado.](https://github.com/mauacruz/delphi_articles/blob/d795e0764c94700ac1f936fe4521fd916a4160d0/ObjectClone/images/objeto%20origem%20criado.png)
 
-Item de estoque clonado.
+**Item de estoque clonado.**
+
+Próximo passo será clonar o item de estoque origem. Será criado o item de estoque **destino** (botão _"clonar"_). Note que o ID dos objetos são diferentes, porém o conteúdo dos campos iguais.
 
 ![Item de estque clonado para destino.](https://github.com/mauacruz/delphi_articles/blob/d795e0764c94700ac1f936fe4521fd916a4160d0/ObjectClone/images/objeto%20item%20estoque%20clonado.png)
 
