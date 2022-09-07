@@ -116,8 +116,8 @@ end;
 </code>
 
 ## Execução
-Desenvolvi um pequeno projeto para ficar mais fácil de visualizar o objeto clonado (código fonte no repositório)
-![Tela inicial do programa.](ObjectClone/images/objeto item estoque clonado.png)
+Desenvolvi um pequeno projeto para ficar mais fácil de visualizar o objeto clonado (código fonte no repositório).
+![Tela inicial do programa.](https://github.com/mauacruz/delphi_articles/blob/32608c8339c97c837c8dbd167ffde86db5c03e6e/ObjectClone/images/objeto%20item%20estoque%20clonado.png)
 
 
 ## Atenção!
