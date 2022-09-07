@@ -115,8 +115,8 @@ end;
 </pre>
 </code>
 
-## Execução
-Desenvolvi um pequeno projeto para ficar mais fácil de visualizar o objeto clonado (código fonte no repositório).
+## Execução 
+Desenvolvi um pequeno projeto para ficar mais fácil de visualizar o objeto clonado (código fonte no repositório) *.
 
 **Tela inicial.**
 
@@ -135,6 +135,8 @@ Após criar o item original, o programa irá exibi-lo na campo a esquerda (méto
 Próximo passo será clonar o item de estoque origem. Será criado o item de estoque **destino** (botão _"clonar"_). Note que o ID dos objetos são diferentes, porém o conteúdo dos campos iguais.
 
 ![Item de estque clonado para destino.](https://github.com/mauacruz/delphi_articles/blob/d795e0764c94700ac1f936fe4521fd916a4160d0/ObjectClone/images/objeto%20item%20estoque%20clonado.png)
+
+* - O programa foi desenvolvido em Delphi 2010 usando apenas recursos nativos.
 
 ## Atenção!
 
