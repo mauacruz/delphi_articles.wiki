@@ -119,11 +119,13 @@ end;
 Desenvolvi um pequeno projeto para ficar mais fácil de visualizar o objeto clonado (código fonte no repositório).
 
 Tela inicial
+![Tela inicial do programa.](https://github.com/mauacruz/delphi_articles/blob/d795e0764c94700ac1f936fe4521fd916a4160d0/ObjectClone/images/tela%20inicial.png)
 
+Item original criado.
+![Item de estoque origem criado.](https://github.com/mauacruz/delphi_articles/blob/d795e0764c94700ac1f936fe4521fd916a4160d0/ObjectClone/images/objeto%20origem%20criado.png)
 
 Item de estoque clonado.
-![Item de Estoque clonado.](https://github.com/mauacruz/delphi_articles/blob/32608c8339c97c837c8dbd167ffde86db5c03e6e/ObjectClone/images/objeto%20item%20estoque%20clonado.png)
-
+![Item de estque clonado para destino.](https://github.com/mauacruz/delphi_articles/blob/d795e0764c94700ac1f936fe4521fd916a4160d0/ObjectClone/images/objeto%20item%20estoque%20clonado.png)
 
 ## Atenção!
 
