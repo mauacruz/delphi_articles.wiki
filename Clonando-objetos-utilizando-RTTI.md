@@ -1,11 +1,9 @@
 ## Introdução
 
 Conceitualmente, um objeto não pode existir em dois lugares ao mesmo tempo. Em programação, isso também é uma verdade.
-Podemos trabalhar com cópias de um mesmo objeto, apesar dessa necessidade ser extremamente rara. Um clone é um objeto idêntico, mas no fundo são dois objetos distintos
+Em alguns casos, precisamos trabalhar com cópias de um mesmo objeto (apesar dessa necessidade ser extremamente rara). Um clone é um objeto idêntico, mas no fundo são dois objetos distintos. O clone da ovelha Dolly era idêntico à original (matriz), mas era outra ovelha! (Dr. Albieri já ensinou isso em "O Clone"! lol).
 
-O clone da ovelha Dolly era idêntico a origem, mas era outra ovelha! (Dr. Albieri já ensinou isso em "O Clone"!)
-
-Brincadeiras a parte, como estamos falando de dois objetos distintos, não tem jeito: temos que copiar cada propriedade.
+Brincadeiras a parte, como estamos falando de dois objetos distintos, não tem jeito: temos que copiar o conteúdo de cada propriedade do objeto origem para o objeto destino.
 
 ## Utilizando RTTI
 
