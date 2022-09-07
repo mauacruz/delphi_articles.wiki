@@ -16,7 +16,109 @@ Para implementarmos nosso exemplo, iremos utilizar três componentes do RTTI:
 
 ## Vamos ao código!
 
-A intenção desse código é exemplificar o básico do RTTI para 
+A unit principal do projeto é a _Clone.uItemEstoque.pas_. Nela definimos a classe **TItemEstoque**, que irá "simular" um objeto para controle de Item de Estoque.
+
+As dependências para implementação do código são (_uses _em _implementation_):
+* Rtti
+* SysUtils
+* ComObj
+* TypInfo
+
+### Construtor
+No construtor do objeto vamos atribuir um ClassID (GUID) apenas para diferenciar o objeto origem do destino.
+<pre>
+<code>
+constructor TItemEstoque.Create;
+begin
+  Self.FID := CreateClassID;
+end;
+</code>
+</pre>
+
+### Método _Clone_
+Esta rotina exemplifica como criar uma instância nova do Item de Estoque e utilizar o Rtti para varrer todas as propriedades e atribuir o valor de _origem_ em _destino_.
+
+<pre>
+<code>
+function TItemEstoque.Clone: TItemEstoque;
+var
+  lContext: TRttiContext;
+  lSourceType, lDestinyType: TRttiType;
+  lSourceProperty, lDestinyProperty: TRttiProperty;
+  lValue: TValue;
+begin
+  Result := TItemEstoque.Create;
+  //Obtém o tipo do objeto origem
+  lSourceType := lContext.GetType(Self.ClassInfo);
+  //Obtém o tipo do objeto destino - neste caso são do mesmo tipo, mas criei para fins didáticos
+  lDestinyType := lContext.GetType(Result.ClassInfo);
+
+  //Percorre todas as propriedades do objeto origem
+  for lSourceProperty in lSourceType.GetProperties do
+  begin
+    //Ignora a propriedade ID, pois cada objeto terá a sua
+    if SameText(lSourceProperty.Name, 'ID') then
+      Continue;
+
+    //Obtém a propriedade de mesmo nome no objeto destino para atribuir o valor (testa se existe)
+    lDestinyProperty := lDestinyType.GetProperty(lSourceProperty.Name);
+    if Assigned(lDestinyProperty) then
+    begin
+      //Pega o valor da propriedade do objeto origem para atribuir ao objeto destino
+      lValue := lSourceProperty.GetValue(Self);
+      lDestinyProperty.SetValue(Result, lValue);
+    end;
+  end;
+end;
+</code>
+</pre>
+
+### Método _ToString_
+Este método irá "converter" o objeto ItemEstoque para _string_, permitindo que seja exibido na tela principal.
+
+<pre>
+<code>
+function TItemEstoque.ToString: string;
+var
+  lSBuilder: TStringBuilder;
+  lContext: TRttiContext;
+  lSourceType: TRttiType;
+  lSourceProperty: TRttiProperty;
+  lValue: TValue;
+  lFormattedValue: string;
+begin
+  lSBuilder := TStringBuilder.Create;
+  try
+    lSourceType := lContext.GetType(Self.ClassType);
+    for lSourceProperty in lSourceType.GetProperties do
+    begin
+      lValue := lSourceProperty.GetValue(Self);
+      //Para formatação, devemos tratar cada tipo do componente TValue
+      case lValue.Kind of
+        tkFloat:
+        begin
+          //Trantamento para conversão de campo Float para TDateTime
+          if CompareText('TDateTime', lSourceProperty.PropertyType.Name) = 0 then
+            lFormattedValue := QuotedStr(FormatDateTime('dd/mm/yyyy hh:MM:ss', lValue.AsExtended))
+          else
+            lFormattedValue := StringReplace(FormatFloat('##0.000', lValue.AsExtended), ',', '.', [rfReplaceAll]);
+        end;
+
+        else lFormattedValue := lValue.ToString;
+      end;
+
+
+      lSBuilder.AppendLine(lSourceProperty.Name + ': ' + lFormattedValue);
+    end;
+    Result := lSBuilder.ToString;
+  finally
+    lSBuilder.Free;
+  end;
+end;
+
+
+</pre>
+</code>
 
 ## Atenção!
 
