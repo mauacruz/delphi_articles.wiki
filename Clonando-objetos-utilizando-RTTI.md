@@ -147,6 +147,8 @@ Aqui estamos trabalhando um objeto com propriedades simples (tipos de dados bás
 
 ## Referência
 [RTTI (Run-time Type Information)](https://edn.embarcadero.com/br/article/41728)
+
 [Um pouco sobre o TValue](http://edgarpavao.com/2017/07/01/um-pouco-sobre-o-tvalue/)
+
 
 
