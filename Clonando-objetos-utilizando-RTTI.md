@@ -103,11 +103,8 @@ begin
           else
             lFormattedValue := StringReplace(FormatFloat('##0.000', lValue.AsExtended), ',', '.', [rfReplaceAll]);
         end;
-
         else lFormattedValue := lValue.ToString;
       end;
-
-
       lSBuilder.AppendLine(lSourceProperty.Name + ': ' + lFormattedValue);
     end;
     Result := lSBuilder.ToString;
@@ -115,8 +112,6 @@ begin
     lSBuilder.Free;
   end;
 end;
-
-
 </pre>
 </code>
 
