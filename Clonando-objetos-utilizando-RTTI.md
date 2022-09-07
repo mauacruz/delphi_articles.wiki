@@ -117,7 +117,7 @@ end;
 
 ## Execução
 Desenvolvi um pequeno projeto para ficar mais fácil de visualizar o objeto clonado (código fonte no repositório)
-
+![Tela inicial do programa.](ObjectClone/images/objeto item estoque clonado.png)
 
 
 ## Atenção!
