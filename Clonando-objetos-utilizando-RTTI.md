@@ -22,6 +22,10 @@ A intenção desse código é exemplificar o básico do RTTI para
 
 ## Atenção!
 
-Aqui estamos trabalhando um objeto com propriedades simples (tipos de dados básicos). Objetos mais complexos - por exemplo, com uma propriedade que seja outro objeto - precisam ser tratados com mais 
+Aqui estamos trabalhando um objeto com propriedades simples (tipos de dados básicos). Objetos mais complexos - por exemplo, com uma propriedade que seja outro objeto (_nested objects_) - precisam ser tratados com recursos mais avançados de RTTI e não é o foco deste artigo.
+
+## Referência
+Usei como base os conceitos deste artigo da Embarcadero:
+[RTTI (Run-time Type Information)](https://edn.embarcadero.com/br/article/41728)
 
 
