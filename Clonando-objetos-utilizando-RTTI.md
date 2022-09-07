@@ -115,6 +115,11 @@ end;
 </pre>
 </code>
 
+## Execução
+Desenvolvi um pequeno projeto para ficar mais fácil de visualizar o objeto clonado (código fonte no repositório)
+
+
+
 ## Atenção!
 
 Aqui estamos trabalhando um objeto com propriedades simples (tipos de dados básicos). Objetos mais complexos - por exemplo, com uma propriedade que seja outro objeto (_nested objects_) - precisam ser tratados com recursos mais avançados de RTTI e não é o foco deste artigo.
