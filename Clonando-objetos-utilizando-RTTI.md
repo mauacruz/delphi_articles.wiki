@@ -16,6 +16,12 @@ Para implementarmos nosso exemplo, iremos utilizar três componentes do RTTI:
 * TRttiType - Possui métodos para pesquisar características de um tipo (classe, record, etc...) como propriedades, campos, métodos, etc.;
 * TRttiProperty - Informações sobre uma propriedade; 
 
+## Vamos ao código!
 
+A intenção desse código é exemplificar o básico do RTTI para 
+
+## Atenção!
+
+Aqui estamos trabalhando um objeto com propriedades simples (tipos de dados básicos). Objetos mais complexos - por exemplo, com uma propriedade que seja outro objeto - precisam ser tratados com mais 
 
 
